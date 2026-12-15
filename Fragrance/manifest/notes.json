@@ -247,6 +247,40 @@
   "image": "notes/geranium.jpg",
   "imageVersion": 1,
   "dataSource": "Fragrance note reference"
+},
+    
+{
+  "id": "rosemary",
+  "name": "Rosemary",
+  "aliases": [
+    "rosemary oil",
+    "rosmarinus officinalis",
+    "salvia rosmarinus",
+    "rosemary herb"
+  ],
+  "family": "aromatic",
+  "origin": "natural",
+  "description": "Fresh, green and herbal with a crisp camphoraceous character, woody undertones and a slightly medicinal aromatic quality.",
+  "mood": "invigorating, refreshing, focused",
+  "image": "notes/rosemary.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
+},
+{
+  "id": "pepperwood",
+  "name": "Pepperwood",
+  "aliases": [
+    "pepper wood",
+    "pepperwood tree",
+    "pepper tree wood"
+  ],
+  "family": "woody",
+  "origin": "natural",
+  "description": "Dry, woody and gently spicy with a warm, peppery character and subtle aromatic nuances.",
+  "mood": "warm, bold, sophisticated",
+  "image": "notes/pepperwood.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
 }
   ]
 }
