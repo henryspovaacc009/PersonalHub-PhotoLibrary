@@ -20,6 +20,23 @@
       "image": "notes/bergamot.jpg",
       "imageVersion": 1,
       "dataSource": "10ML Fragrance Index"
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "aliases": [
+        "lavanda",
+        "Lavendel",
+        "lavande",
+        "lavandă"
+      ],
+      "family": "aromatic",
+      "origin": "natural",
+      "description": "Clean, herbal and floral with a camphor-like freshness.",
+      "mood": "clean, calm, classic",
+      "image": "notes/lavender.jpg",
+      "imageVersion": 1,
+      "dataSource": "10ML Fragrance Index"
     }
   ]
 }
