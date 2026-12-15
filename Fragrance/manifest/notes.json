@@ -55,6 +55,22 @@
       "image": "notes/vanilla.jpg",
       "imageVersion": 1,
       "dataSource": "10ML Fragrance Index"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "aliases": [
+        "rosa",
+        "trandafir",
+        "damask rose"
+      ],
+      "family": "floral",
+      "origin": "natural",
+      "description": "Classic, honeyed, green-fresh and slightly spicy bloom.",
+      "mood": "romantic, lush, timeless",
+      "image": "notes/rose.jpg",
+      "imageVersion": 1,
+      "dataSource": "10ML Fragrance Index"
     }
   ]
 }
