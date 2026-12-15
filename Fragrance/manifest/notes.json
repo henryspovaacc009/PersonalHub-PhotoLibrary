@@ -124,6 +124,25 @@
   "image": "notes/blackcurrant.jpg",
   "imageVersion": 1,
   "dataSource": "Fragrance note reference"
+    },
+    {
+  "id": "mandarin",
+  "name": "Mandarin",
+  "aliases": [
+    "mandarin orange",
+    "mandarine",
+    "tangerine",
+    "citrus reticulata",
+    "red mandarin",
+    "green mandarin"
+  ],
+  "family": "citrus",
+  "origin": "natural",
+  "description": "Sweet, juicy and softly sparkling citrus with a gentle floral quality and a rounded, slightly green freshness.",
+  "mood": "bright, cheerful, refreshing",
+  "image": "notes/mandarin.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
     }
   ]
 }
