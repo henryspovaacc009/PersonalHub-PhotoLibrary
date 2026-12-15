@@ -1,5 +1,25 @@
+
 {
   "schemaVersion": 1,
   "category": "fragrance",
-  "notes": []
+  "notes": [
+    {
+      "id": "bergamot",
+      "name": "Bergamot",
+      "aliases": [
+        "bergamotto",
+        "Bergamotte",
+        "bergamote",
+        "bergamota",
+        "bergamotă"
+      ],
+      "family": "citrus",
+      "origin": "natural",
+      "description": "Sparkling, slightly floral citrus with a green, tea-like bitterness.",
+      "mood": "bright, polished, uplifting",
+      "image": "notes/bergamot.jpg",
+      "imageVersion": 1,
+      "dataSource": "10ML Fragrance Index"
+    }
+  ]
 }
