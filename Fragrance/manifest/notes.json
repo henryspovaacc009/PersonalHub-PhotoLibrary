@@ -107,5 +107,23 @@
       "imageVersion": 1,
       "dataSource": "10ML Fragrance Index"
     }
+    {
+  "id": "blackcurrant",
+  "name": "Blackcurrant",
+  "aliases": [
+    "black currant",
+    "cassis",
+    "blackcurrant berry",
+    "black currant berry",
+    "bourgeons de cassis"
+  ],
+  "family": "fruity",
+  "origin": "natural",
+  "description": "Tart, juicy dark berry with a green, slightly sharp and subtly earthy character. Its buds add a distinctive green, slightly sulfurous facet.",
+  "mood": "vibrant, juicy, fresh",
+  "image": "notes/blackcurrant.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
+    }
   ]
 }
