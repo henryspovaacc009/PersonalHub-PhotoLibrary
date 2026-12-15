@@ -160,6 +160,93 @@
   "image": "notes/patchouli.jpg",
   "imageVersion": 1,
   "dataSource": "Fragrance note reference"
+},
+    
+{
+  "id": "oakmoss",
+  "name": "Oakmoss",
+  "aliases": [
+    "oak moss",
+    "evernia prunastri",
+    "tree moss",
+    "lichen"
+  ],
+  "family": "mossy",
+  "origin": "natural",
+  "description": "Earthy, damp and forest-like with green, woody and slightly leathery undertones. It adds depth and a sophisticated mossy character to fragrances.",
+  "mood": "earthy, elegant, mysterious",
+  "image": "notes/oakmoss.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
+},
+{
+  "id": "cedar",
+  "name": "Cedar",
+  "aliases": [
+    "cedarwood",
+    "cedar wood",
+    "cedarwood oil",
+    "cedrus"
+  ],
+  "family": "woody",
+  "origin": "natural",
+  "description": "Dry, clean and aromatic wood with a warm pencil-shaving quality, subtle resinous facets and a calm, grounding character.",
+  "mood": "grounding, clean, confident",
+  "image": "notes/cedar.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
+},
+{
+  "id": "sandalwood",
+  "name": "Sandalwood",
+  "aliases": [
+    "sandal wood",
+    "santal",
+    "santalum album",
+    "white sandalwood",
+    "mysore sandalwood"
+  ],
+  "family": "woody",
+  "origin": "natural",
+  "description": "Smooth, creamy and soft woody aroma with milky, warm and subtly sweet undertones. It creates a velvety and comforting fragrance character.",
+  "mood": "creamy, serene, luxurious",
+  "image": "notes/sandalwood.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
+},
+{
+  "id": "tonka-bean",
+  "name": "Tonka Bean",
+  "aliases": [
+    "tonka",
+    "coumarou",
+    "dipteryx odorata",
+    "tonquin bean"
+  ],
+  "family": "sweet",
+  "origin": "natural",
+  "description": "Warm, sweet and comforting with vanilla-like creaminess, almond nuances, soft spice and a distinctive hay-like quality.",
+  "mood": "cozy, sensual, comforting",
+  "image": "notes/tonka-bean.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
+},
+{
+  "id": "geranium",
+  "name": "Geranium",
+  "aliases": [
+    "geranium oil",
+    "rose geranium",
+    "pelargonium",
+    "pelargonium graveolens"
+  ],
+  "family": "floral",
+  "origin": "natural",
+  "description": "Fresh green floral aroma with rosy, herbal and slightly minty facets. It brings a crisp, aromatic brightness to floral and masculine fragrances.",
+  "mood": "fresh, balanced, refined",
+  "image": "notes/geranium.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
 }
   ]
 }
