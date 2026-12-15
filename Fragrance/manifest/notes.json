@@ -143,6 +143,23 @@
   "image": "notes/mandarin.jpg",
   "imageVersion": 1,
   "dataSource": "Fragrance note reference"
-    }
+    },
+    {
+  "id": "patchouli",
+  "name": "Patchouli",
+  "aliases": [
+    "patchouly",
+    "patchouli oil",
+    "pogostemon cablin",
+    "pachouli"
+  ],
+  "family": "woody",
+  "origin": "natural",
+  "description": "Deep, earthy and woody with a distinctive damp-soil character, subtle sweetness and a slightly dark, musky richness.",
+  "mood": "earthy, mysterious, grounding",
+  "image": "notes/patchouli.jpg",
+  "imageVersion": 1,
+  "dataSource": "Fragrance note reference"
+}
   ]
 }
