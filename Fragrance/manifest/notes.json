@@ -37,6 +37,24 @@
       "image": "notes/lavender.jpg",
       "imageVersion": 1,
       "dataSource": "10ML Fragrance Index"
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "aliases": [
+        "vaniglia",
+        "Vanille",
+        "vanille",
+        "vainilla",
+        "vanilie"
+      ],
+      "family": "gourmand",
+      "origin": "both",
+      "description": "Warm, creamy, sweet and comforting, like custard and cured pods.",
+      "mood": "comforting, sweet, warm",
+      "image": "notes/vanilla.jpg",
+      "imageVersion": 1,
+      "dataSource": "10ML Fragrance Index"
     }
   ]
 }
