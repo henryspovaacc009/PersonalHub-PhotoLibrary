@@ -72,23 +72,40 @@
       "imageVersion": 1,
       "dataSource": "10ML Fragrance Index"
     },
-{
-  "id": "orange-blossom",
-  "name": "Orange Blossom",
-  "aliases": [
-    "fiori d'arancio",
-    "Orangenblüte",
-    "fleur d'oranger",
-    "azahar",
-    "floare de portocal"
-  ],
-  "family": "white-floral",
-  "origin": "natural",
-  "description": "Honeyed, green, indolic white flower with a citrus lift.",
-  "mood": "honeyed, pure, sunny",
-  "image": "notes/orange-blossom.jpg",
-  "imageVersion": 1,
-  "dataSource": "10ML Fragrance Index"
-}
+    {
+      "id": "orange-blossom",
+      "name": "Orange Blossom",
+      "aliases": [
+        "fiori d'arancio",
+        "Orangenblüte",
+        "fleur d'oranger",
+        "azahar",
+        "floare de portocal"
+      ],
+      "family": "white-floral",
+      "origin": "natural",
+      "description": "Honeyed, green, indolic white flower with a citrus lift.",
+      "mood": "honeyed, pure, sunny",
+      "image": "notes/orange-blossom.jpg",
+      "imageVersion": 1,
+      "dataSource": "10ML Fragrance Index"
+    },
+    {
+      "id": "ambroxan",
+      "name": "Ambroxan",
+      "aliases": [
+        "ambrox",
+        "ambroxano",
+        "ambroxide",
+        "Ambroxide"
+      ],
+      "family": "amber",
+      "origin": "synthetic",
+      "description": "Warm, salty, mineral-woody amber with a skin-like glow.",
+      "mood": "radiant, salty, modern",
+      "image": "notes/ambroxan.jpg",
+      "imageVersion": 1,
+      "dataSource": "10ML Fragrance Index"
+    }
   ]
 }
