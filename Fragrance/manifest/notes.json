@@ -281,6 +281,556 @@
   "image": "notes/pepperwood.jpg",
   "imageVersion": 1,
   "dataSource": "Fragrance note reference"
-}
+},
+  {
+    "id": "acorn",
+    "name": "Acorn",
+    "aliases": ["oak nut", "acorn nut"],
+    "family": "nutty",
+    "origin": "natural",
+    "description": "A dry, earthy and mildly nutty scent reminiscent of oak acorns.",
+    "image": "notes/acorn.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "almond",
+    "name": "Almond",
+    "aliases": ["sweet almond", "bitter almond", "almond oil"],
+    "family": "nutty",
+    "origin": "natural",
+    "description": "A soft, creamy, sweet and slightly marzipan-like nutty aroma.",
+    "image": "notes/almond.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "aliases": ["fresh apple", "green apple", "apple fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A crisp, juicy and refreshing fruity aroma with sweet or tart facets.",
+    "image": "notes/apple.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "apricot",
+    "name": "Apricot",
+    "aliases": ["apricot fruit", "apricot flesh"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A soft, velvety and sweet fruity scent with delicate peach-like nuances.",
+    "image": "notes/apricot.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "blackberry",
+    "name": "Blackberry",
+    "aliases": ["black berries", "bramble berry"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A dark, juicy berry aroma combining sweetness with a slightly tart character.",
+    "image": "notes/blackberry.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "blood-orange",
+    "name": "Blood Orange",
+    "aliases": ["blood orange peel", "red orange", "sanguinello"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A bright citrus aroma with sweet orange freshness and subtle berry-like facets.",
+    "image": "notes/blood-orange.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "blueberry",
+    "name": "Blueberry",
+    "aliases": ["bilberry", "blue berries"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A soft, sweet and slightly tart dark berry aroma.",
+    "image": "notes/blueberry.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "cantaloupe",
+    "name": "Cantaloupe",
+    "aliases": ["muskmelon", "cantaloupe melon"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A juicy, sweet and watery melon aroma with a soft tropical character.",
+    "image": "notes/cantaloupe.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "carambola",
+    "name": "Carambola",
+    "aliases": ["star fruit", "starfruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A fresh, lightly sweet and tangy tropical fruit aroma.",
+    "image": "notes/carambola.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "aliases": ["carrot seed", "carrot seed oil"],
+    "family": "vegetal",
+    "origin": "natural",
+    "description": "An earthy, sweet and softly green aroma with root-like nuances.",
+    "image": "notes/carrot.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "cherry",
+    "name": "Cherry",
+    "aliases": ["sweet cherry", "wild cherry", "black cherry"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A sweet, juicy fruit aroma that can have a tart or almond-like character.",
+    "image": "notes/cherry.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "chestnut",
+    "name": "Chestnut",
+    "aliases": ["roasted chestnut", "sweet chestnut"],
+    "family": "nutty",
+    "origin": "natural",
+    "description": "A warm, soft and slightly sweet nutty aroma with roasted facets.",
+    "image": "notes/chestnut.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "chinotto",
+    "name": "Chinotto",
+    "aliases": ["bitter orange", "myrtle-leaved orange"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A bitter, aromatic citrus scent with green and slightly spicy nuances.",
+    "image": "notes/chinotto.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "citron",
+    "name": "Citron",
+    "aliases": ["citron fruit", "cedrat", "citron peel"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A sharp, fresh citrus aroma with a distinctive aromatic peel character.",
+    "image": "notes/citron.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "coconut",
+    "name": "Coconut",
+    "aliases": ["coconut milk", "coconut flesh", "coconut water"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A creamy, sweet and tropical aroma with milky and slightly nutty facets.",
+    "image": "notes/coconut.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "aliases": ["cucumber peel", "fresh cucumber"],
+    "family": "green",
+    "origin": "natural",
+    "description": "A watery, crisp and cooling green aroma.",
+    "image": "notes/cucumber.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "fig",
+    "name": "Fig",
+    "aliases": ["fig fruit", "fig milk", "fig leaf"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A creamy, green and mildly sweet aroma with milky and woody nuances.",
+    "image": "notes/fig.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "fruity-notes",
+    "name": "Fruity Notes",
+    "aliases": ["fruity accord", "fruit accord", "mixed fruits"],
+    "family": "fruity",
+    "origin": "mixed",
+    "description": "A general fruity accord that combines sweet, juicy and fresh fruit impressions.",
+    "image": "notes/fruity-notes.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "grapefruit",
+    "name": "Grapefruit",
+    "aliases": ["pink grapefruit", "white grapefruit", "grapefruit peel"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A sparkling citrus aroma with tart, bitter and refreshing facets.",
+    "image": "notes/grapefruit.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "green-tangerine",
+    "name": "Green Tangerine",
+    "aliases": ["green mandarin", "unripe tangerine", "green mandarin peel"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A fresh, green and slightly bitter citrus aroma with lively peel nuances.",
+    "image": "notes/green-tangerine.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "hazelnut",
+    "name": "Hazelnut",
+    "aliases": ["filbert", "hazelnut oil", "roasted hazelnut"],
+    "family": "nutty",
+    "origin": "natural",
+    "description": "A warm, creamy and gently sweet nutty aroma with roasted facets.",
+    "image": "notes/hazelnut.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "aliases": ["lemon peel", "lemon zest", "lemon oil"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A sharp, sparkling and refreshing citrus aroma with a clean zesty character.",
+    "image": "notes/lemon.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "lime",
+    "name": "Lime",
+    "aliases": ["lime peel", "key lime", "lime zest"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A lively, tart and refreshing citrus aroma with green and zesty facets.",
+    "image": "notes/lime.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "litchi",
+    "name": "Litchi",
+    "aliases": ["lychee", "lichee", "litchi fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A delicate, juicy and sweet tropical fruit aroma with floral nuances.",
+    "image": "notes/litchi.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "aliases": ["mango fruit", "ripe mango", "green mango"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A rich, juicy and tropical aroma ranging from green and tangy to creamy and sweet.",
+    "image": "notes/mango.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "melon",
+    "name": "Melon",
+    "aliases": ["fresh melon", "honeydew melon", "melon fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A watery, sweet and refreshing fruity aroma.",
+    "image": "notes/melon.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "neroli",
+    "name": "Neroli",
+    "aliases": ["orange blossom oil", "bitter orange blossom", "citrus aurantium flower"],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A fresh, elegant orange-blossom aroma with citrus, green and honeyed nuances.",
+    "image": "notes/neroli.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "papaya",
+    "name": "Papaya",
+    "aliases": ["pawpaw", "papaya fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A soft, sweet and tropical fruit aroma with creamy and musky nuances.",
+    "image": "notes/papaya.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "passionfruit",
+    "name": "Passionfruit",
+    "aliases": ["passion fruit", "maracuja", "passionfruit pulp"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "An exotic, juicy and tangy tropical aroma with sweet and tart facets.",
+    "image": "notes/passionfruit.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "peach",
+    "name": "Peach",
+    "aliases": ["peach fruit", "white peach", "peach skin"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A soft, velvety and juicy fruity aroma with sweet floral nuances.",
+    "image": "notes/peach.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "peanut",
+    "name": "Peanut",
+    "aliases": ["groundnut", "peanut oil", "roasted peanut"],
+    "family": "nutty",
+    "origin": "natural",
+    "description": "A warm, earthy and roasted nutty aroma with creamy facets.",
+    "image": "notes/peanut.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "pear",
+    "name": "Pear",
+    "aliases": ["pear fruit", "green pear", "juicy pear"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A fresh, juicy and delicate fruity aroma with watery sweetness.",
+    "image": "notes/pear.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "persimmon",
+    "name": "Persimmon",
+    "aliases": ["kaki", "persimmon fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A mellow, sweet and softly honeyed fruit aroma.",
+    "image": "notes/persimmon.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "petitgrain",
+    "name": "Petitgrain",
+    "aliases": ["petit grain", "bitter orange leaf", "orange leaf oil"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A green, woody and slightly bitter citrus aroma from orange leaves and twigs.",
+    "image": "notes/petitgrain.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "pineapple",
+    "name": "Pineapple",
+    "aliases": ["pineapple fruit", "ananas"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A bright, juicy and tropical fruity aroma with sweet and tangy facets.",
+    "image": "notes/pineapple.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "pistachio",
+    "name": "Pistachio",
+    "aliases": ["pistachio nut", "roasted pistachio"],
+    "family": "nutty",
+    "origin": "natural",
+    "description": "A creamy, mildly sweet and distinctive green nutty aroma.",
+    "image": "notes/pistachio.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "pitahaya",
+    "name": "Pitahaya",
+    "aliases": ["dragon fruit", "dragonfruit", "pitaya"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A delicate, lightly sweet and refreshing tropical fruit aroma.",
+    "image": "notes/pitahaya.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "plum",
+    "name": "Plum",
+    "aliases": ["plum fruit", "dried plum", "black plum"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A rich, juicy and sweet fruit aroma with tart and dark fruity nuances.",
+    "image": "notes/plum.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "pomegranate",
+    "name": "Pomegranate",
+    "aliases": ["pomegranate fruit", "grenadine"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A juicy, tart and sweet fruity aroma with sparkling red-fruit facets.",
+    "image": "notes/pomegranate.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "pumpkin",
+    "name": "Pumpkin",
+    "aliases": ["pumpkin flesh", "pumpkin seed"],
+    "family": "vegetal",
+    "origin": "natural",
+    "description": "A mild, earthy and subtly sweet aroma with creamy and autumnal nuances.",
+    "image": "notes/pumpkin.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "quince",
+    "name": "Quince",
+    "aliases": ["quince fruit", "membrillo"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A crisp, tart and aromatic fruit scent with delicate floral sweetness.",
+    "image": "notes/quince.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "raspberry",
+    "name": "Raspberry",
+    "aliases": ["red raspberry", "raspberry fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A bright, sweet and tart berry aroma with juicy fruity facets.",
+    "image": "notes/raspberry.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "red-apple",
+    "name": "Red Apple",
+    "aliases": ["ripe red apple", "red apple fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A sweet, crisp and juicy apple aroma with rounded fruity facets.",
+    "image": "notes/red-apple.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "red-berries",
+    "name": "Red Berries",
+    "aliases": ["red berry", "red berry accord", "mixed red berries"],
+    "family": "fruity",
+    "origin": "mixed",
+    "description": "A lively blend of sweet and tart red berry impressions.",
+    "image": "notes/red-berries.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "red-currant",
+    "name": "Red Currant",
+    "aliases": ["redcurrant", "red currants", "ribes rubrum"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A crisp, tangy and slightly tart berry aroma with refreshing green facets.",
+    "image": "notes/red-currant.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "red-fruits",
+    "name": "Red Fruits",
+    "aliases": ["red fruit", "red fruit accord", "mixed red fruits"],
+    "family": "fruity",
+    "origin": "mixed",
+    "description": "A broad fruity accord suggesting ripe, sweet and tangy red fruits.",
+    "image": "notes/red-fruits.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "rhubarb",
+    "name": "Rhubarb",
+    "aliases": ["rhubarb stalk", "rhubarb root"],
+    "family": "green",
+    "origin": "natural",
+    "description": "A sharp, tart and green aroma with crisp vegetal and fruity nuances.",
+    "image": "notes/rhubarb.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "roasted-nuts",
+    "name": "Roasted Nuts",
+    "aliases": ["roasted nut accord", "toasted nuts", "mixed roasted nuts"],
+    "family": "nutty",
+    "origin": "mixed",
+    "description": "A warm, toasted and comforting nutty accord with rich roasted facets.",
+    "image": "notes/roasted-nuts.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "aliases": ["garden strawberry", "strawberry fruit"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A sweet, juicy and bright berry aroma with soft green nuances.",
+    "image": "notes/strawberry.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "tropical-fruits",
+    "name": "Tropical Fruits",
+    "aliases": ["tropical fruit", "tropical fruit accord", "exotic fruits"],
+    "family": "fruity",
+    "origin": "mixed",
+    "description": "A broad, juicy and sweet accord inspired by a variety of tropical fruits.",
+    "image": "notes/tropical-fruits.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "walnut",
+    "name": "Walnut",
+    "aliases": ["walnut nut", "walnut oil", "english walnut"],
+    "family": "nutty",
+    "origin": "natural",
+    "description": "A dry, earthy and slightly bitter nutty aroma with woody nuances.",
+    "image": "notes/walnut.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "watermelon",
+    "name": "Watermelon",
+    "aliases": ["watermelon fruit", "watermelon rind"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A watery, fresh and lightly sweet fruity aroma with cooling facets.",
+    "image": "notes/watermelon.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "wild-strawberry",
+    "name": "Wild Strawberry",
+    "aliases": ["woodland strawberry", "fragaria vesca"],
+    "family": "fruity",
+    "origin": "natural",
+    "description": "A delicate, sweet and fragrant strawberry aroma with soft floral nuances.",
+    "image": "notes/wild-strawberry.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "yellow-fruits",
+    "name": "Yellow Fruits",
+    "aliases": ["yellow fruit", "yellow fruit accord", "mixed yellow fruits"],
+    "family": "fruity",
+    "origin": "mixed",
+    "description": "A broad fruity accord suggesting ripe, sweet and juicy yellow fruits.",
+    "image": "notes/yellow-fruits.jpg",
+    "imageVersion": 1
+  },
+  {
+    "id": "yuzu",
+    "name": "Yuzu",
+    "aliases": ["yuzu citrus", "yuzu peel", "citrus junos"],
+    "family": "citrus",
+    "origin": "natural",
+    "description": "A distinctive aromatic citrus scent with tart, fresh and slightly bitter facets.",
+    "image": "notes/yuzu.jpg",
+    "imageVersion": 1
+  }
   ]
 }
