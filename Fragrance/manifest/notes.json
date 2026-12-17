@@ -2641,6 +2641,114 @@
     "image": "notes/charcoal.jpg",
     "imageVersion": 1,
     "dataSource": "User-curated fragrance note library"
+  },
+    {
+    "id": "abelia",
+    "name": "Abelia",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/abelia.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "acacia",
+    "name": "Acacia",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/acacia.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "african-marigold",
+    "name": "African Marigold",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/african-marigold.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "aglaia",
+    "name": "Aglaia",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/aglaia.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "alstroemeria",
+    "name": "Alstroemeria",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/alstroemeria.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "althaea",
+    "name": "Althaea",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/althaea.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "alumroot",
+    "name": "Alumroot",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/alumroot.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "alyssum",
+    "name": "Alyssum",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/alyssum.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
+  },
+  {
+    "id": "amaryllis",
+    "name": "Amaryllis",
+    "aliases": [],
+    "family": "floral",
+    "origin": "natural",
+    "description": "A floral fragrance impression with a distinctive petal-like character, adding softness and natural elegance.",
+    "mood": "floral, graceful, expressive",
+    "image": "notes/amaryllis.jpg",
+    "imageVersion": 1,
+    "dataSource": "User-curated fragrance note library"
   }
   ]
 }
