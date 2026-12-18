@@ -2126,7 +2126,7 @@
   {
     "id": "dates",
     "name": "Dates",
-    "aliases": [],
+    "aliases": ["date"],
     "family": "gourmand",
     "origin": "natural",
     "description": "A sweet, edible-inspired impression with creamy, sugary or dessert-like facets.",
