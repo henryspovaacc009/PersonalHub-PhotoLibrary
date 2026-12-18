@@ -3310,7 +3310,7 @@
   {
     "id": "oriental-accord",
     "name": "Oriental Accord",
-    "aliases": [],
+    "aliases": ["oriental-note", "oriental-notes"],
     "family": "amber",
     "origin": "accord",
     "description": "Warm, rich and resinous.",
@@ -3322,7 +3322,7 @@
   {
     "id": "oriental-notes",
     "name": "Oriental Notes",
-    "aliases": [],
+    "aliases": ["oriental-accord", "oriental-accords"],
     "family": "amber",
     "origin": "accord",
     "description": "Warm, rich and resinous.",
