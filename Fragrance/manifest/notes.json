@@ -3320,18 +3320,6 @@
     "dataSource": "User-curated fragrance note library"
   },
   {
-    "id": "oriental-notes",
-    "name": "Oriental Notes",
-    "aliases": ["oriental-accord", "oriental-accords"],
-    "family": "amber",
-    "origin": "accord",
-    "description": "Warm, rich and resinous.",
-    "mood": "warm, rich",
-    "image": "notes/oriental-notes.jpg",
-    "imageVersion": 1,
-    "dataSource": "User-curated fragrance note library"
-  },
-  {
     "id": "oud",
     "name": "Oud",
     "aliases": [],
